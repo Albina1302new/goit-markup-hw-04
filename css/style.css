@@ -358,40 +358,28 @@ ol {
   color: #f4f4fd;
   line-height: 1.17;
 }
-.p-text-footer {
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: inherit;
-  max-width: 300px;
-}
-
-.p-text-footer-social-media {
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #ffffff;
-  margin-bottom: 16px;
-}
-.social-media-list-footer {
+.social-media-container-footer {
   display: flex;
   gap: 16px;
 }
 
-.social-media-list-item-footer {
-  width: 40px;
-  height: 40px;
+.social-media-title-footer {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin-bottom: 16px;
+  color: #ffffff;
 }
 
 .social-media-link-footer {
-  background-color: #4d5ae5;
-  border-radius: 50%;
   display: flex;
-  align-items: center;
   justify-content: center;
-  height: 100%;
-  width: 100%;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -400,17 +388,14 @@ ol {
   background-color: #31d0aa;
 }
 
-.social-media-svg-footer {
+.social-media-icon-footer {
   fill: #f4f4fd;
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
-.logo-text {
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #f4f4fd;
-  max-width: 264px;
-  /*   margin-top: 16px; */
+
+.social-media-link-footer:hover .media-icon,
+.social-media-link-footer:focus .media-icon {
+  fill: #404bbf;
 }
 a {
   text-decoration: none;
