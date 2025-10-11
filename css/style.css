@@ -266,10 +266,6 @@ ol {
   width: 40px;
   height: 40px;
 }
-.social-media:hover,
-.social-media:focus {
-  background-color: #404bbf;
-}
 .social-media-link {
   width: 40px;
   height: 40px;
@@ -362,45 +358,7 @@ ol {
   color: #f4f4fd;
   line-height: 1.17;
 }
-.social-media-container {
-  display: flex;
-  gap: 16px;
-}
 
-.social-media-title {
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  margin-bottom: 16px;
-  color: #ffffff;
-}
-
-.social-media-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background-color: #4d5ae5;
-  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.social-media-link:hover,
-.social-media-link:focus {
-  background-color: #31d0aa;
-}
-
-.social-media-icon {
-  fill: #f4f4fd;
-  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.social-media-link:hover .media-icon,
-.social-media-link:focus .media-icon {
-  fill: #404bbf;
-}
 .logo-text {
   font-weight: 400;
   font-size: 16px;
